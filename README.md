@@ -12,6 +12,18 @@ GitHub Pages serves the root of the `main` branch. The site uses HTML, CSS and J
 
 Both CV links use the same file. Replacing it keeps the URL stable for applications. The biography, teaching and background sections are edited separately in [index.html](index.html). Keep private documents outside this public repository. Earlier versions remain in Git history.
 
+## Add or replace a headshot
+
+For the first photo, place a web-ready JPEG named `portrait.jpg` in the root. Replace the `<!-- Portrait -->` comment in `index.html` with this markup, then commit both files. The layout adapts automatically. A portrait crop with a 4:5 aspect ratio works best.
+
+```html
+<div class="portrait">
+  <img src="portrait.jpg" alt="Shakhzod Nomozov" fetchpriority="high">
+</div>
+```
+
+For later updates, replace only `portrait.jpg`. Check that the image has no location metadata before uploading it.
+
 ## Update the website
 
 | Task | File or section |

@@ -174,7 +174,7 @@ h1 { font-size: clamp(3rem, 5.18vw, 4.4rem); line-height: 1.05; letter-spacing: 
   border-radius: 5px;
 }
 .primary .icon, .paper-links .icon { width: 1em; height: 1em; }
-.bio .actions :not(.primary) { color: var(--ink); }
+.bio .actions a:not(.primary) { color: var(--ink); }
 .bio .actions a:not(.primary) .icon { color: var(--wine); }
 
 /* A two-column introduction when the site has no portrait. */
@@ -342,7 +342,7 @@ footer a .icon { width: 1rem; height: 1rem; }
   .bio > p:nth-of-type(n+3), .bio .actions { grid-column: 1/-1; }
   .bio p:not(.affiliation) + p, .affiliation { margin: 0; }
   .bio .actions { margin-top: .55rem; }
-  .bio:only-child { display: grid; gap: 1rem; }
+  .bio:only-child { display: grid; gap: .88rem; }
   h1 { font-size: clamp(2.7rem, 6.65vw, 3.5rem); }
   .paper { grid-template-columns: 1fr; gap: 1.7rem; }
   .figure { max-width: 30rem; width: 100%; }
@@ -356,13 +356,14 @@ footer a .icon { width: 1rem; height: 1rem; }
   .section { padding: 2.35rem 0; }
   .section h2 { margin-bottom: 1.52rem; }
   .intro { padding: 2.2rem 0 2.5rem; grid-template-columns: minmax(0,1fr) 28%; row-gap: .6rem; }
+  .bio:only-child { gap: .58rem; }
   h1 { align-self: end; font-size: clamp(2rem, 9.3vw, 3rem); }
   .portrait { grid-row: 1/3; align-self: center; }
   .affiliation { font-size: 1.02rem; }
   .affiliation span:first-child { display: none; }
   .affiliation .university { display: block; }
   .intro .bio > p:not(.affiliation) { grid-column: 1/-1; margin-top: .25rem; line-height: 1.49; font-size: 1.1rem; }
-  .bio > .affiliation + p { padding-top: .68rem; }
+  .bio > .affiliation + p { padding-top: .48rem; }
   .actions, .paper-links { column-gap: 1.15rem; }
   .actions a, .actions button { font-size: 1rem; gap: .36em; }
   .actions .primary { padding: .75rem .96rem; }
