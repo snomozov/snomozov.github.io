@@ -10,19 +10,11 @@ GitHub Pages serves the root of the `main` branch. The site uses HTML, CSS and J
 2. Open [Upload files](https://github.com/snomozov/snomozov.github.io/upload/main) at the repository root. Select only the new PDF and commit the replacement to `main`.
 3. After the [Pages deployment](https://github.com/snomozov/snomozov.github.io/actions) finishes, open the [public PDF](https://snomozov.github.io/Shakhzod-Nomozov-CV.pdf) and check its first page. Refresh if the browser shows a cached copy.
 
-Both CV links use the same file. Replacing it keeps the URL stable for applications. The biography, teaching and background sections are edited separately in [index.html](index.html). Keep private documents outside this public repository. Earlier versions remain in Git history.
+The CV link in the top navigation opens the PDF in a new tab. The homepage button and the download under Contact use the same file. Replacing it keeps the URL stable for applications. The biography, teaching and background sections are edited separately in [index.html](index.html). Keep private documents outside this public repository. Earlier versions remain in Git history.
 
-## Add or replace a headshot
+## Replace the headshot
 
-For the first photo, place a web-ready JPEG named `portrait.jpg` in the root. Replace the `<!-- Portrait -->` comment in `index.html` with this markup, then commit both files. The layout adapts automatically. A portrait crop with a 4:5 aspect ratio works best.
-
-```html
-<div class="portrait">
-  <img src="portrait.jpg" alt="Shakhzod Nomozov" fetchpriority="high">
-</div>
-```
-
-For later updates, replace only `portrait.jpg`. Check that the image has no location metadata before uploading it.
+Upload a web-ready JPEG named `headshot.jpg` to the repository root and commit the replacement to `main`. The image is shown in full. A 4:5 portrait works best. Check that it has no location metadata before uploading it.
 
 ## Update the website
 

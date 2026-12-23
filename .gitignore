@@ -4,3 +4,4 @@ __pycache__/
 .env
 *.pdf
 !Shakhzod-Nomozov-CV.pdf
+/portrait.jpg

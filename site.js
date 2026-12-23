@@ -1,7 +1,8 @@
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('#nav');
 const header = document.querySelector('.masthead');
-const links = [...nav.querySelectorAll('a')];
+// Track only links to sections on this page. The CV opens a separate document.
+const links = [...nav.querySelectorAll('a[href^="#"]')];
 const sections = links.map(link => document.querySelector(link.hash));
 
 function setMenu(open) {
